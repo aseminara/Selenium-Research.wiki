@@ -1,0 +1,1 @@
+Some times page_source prints something different than the actual page, this is because it returns stringified current DOM representation, not the source code of the page sent by a web server.
